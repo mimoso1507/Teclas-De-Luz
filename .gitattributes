@@ -1,0 +1,2 @@
+rayo-sabio/*.nro filter=lfs diff=lfs merge=lfs -text
+rayo-sabio/*.apk filter=lfs diff=lfs merge=lfs -text
